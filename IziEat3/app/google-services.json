@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "969432447357",
+    "firebase_url": "https://izieat-default-rtdb.firebaseio.com",
+    "project_id": "izieat",
+    "storage_bucket": "izieat.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969432447357:android:e8f4257c33a40954d4f414",
+        "android_client_info": {
+          "package_name": "com.example.izieat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8olfutcvFbF819-eJVLD879Kk9PzN1u0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

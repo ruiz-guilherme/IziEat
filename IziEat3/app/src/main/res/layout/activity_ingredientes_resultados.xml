@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E4DCD1"
+    tools:context=".IngredientesResultados">
+
+
+    <TextView
+        android:id="@+id/textView17"
+        android:layout_width="412dp"
+        android:layout_height="53dp"
+        android:layout_marginBottom="2dp"
+        android:background="#FFFFFF"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/textView18"
+        android:layout_width="423dp"
+        android:layout_height="47dp"
+        android:background="#FFFFFF"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="-4dp"
+        tools:ignore="MissingConstraints" />
+
+    <Button
+        android:id="@+id/home4"
+        android:layout_width="199dp"
+        android:layout_height="60dp"
+        android:layout_marginEnd="194dp"
+        android:background="#00FFFFFF"
+        app:icon="@drawable/baseline_home_24"
+        app:iconGravity="textStart"
+        app:iconTint="#DB763E"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/perfil4"
+        android:layout_width="194dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="199dp"
+        android:background="#00FFFFFF"
+        app:icon="@drawable/baseline_person_24"
+        app:iconGravity="textStart"
+        app:iconTint="#DB763E"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView9"
+        android:layout_width="45dp"
+        android:layout_height="34dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/image_removebg_preview__3_" />
+
+    <TextView
+        android:id="@+id/textView20"
+        android:layout_width="394dp"
+        android:layout_height="52dp"
+        android:layout_marginTop="44dp"
+        android:background="#00FFFFFF"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:text="Receitas Encontradas:"
+        android:textAlignment="center"
+        android:textAllCaps="false"
+        android:textColor="#DB763E"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.47"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="96dp"
+        android:layout_marginEnd="4dp"
+        android:layout_marginBottom="66dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewResultados"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:paddingBottom="5dp" />
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

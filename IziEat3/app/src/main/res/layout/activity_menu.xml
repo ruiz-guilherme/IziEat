@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E4DCD1"
+    tools:context=".Menu">
+
+    <TextView
+        android:id="@+id/textView9"
+        android:layout_width="412dp"
+        android:layout_height="53dp"
+        android:layout_marginBottom="2dp"
+        android:background="#FFFFFF"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/textView7"
+        android:layout_width="393dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="60dp"
+        android:background="#00FFFFFF"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:text="Selecione o Método de Busca:"
+        android:textAlignment="center"
+        android:textAllCaps="false"
+        android:textColor="#DB763E"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="423dp"
+        android:layout_height="47dp"
+        android:background="#FFFFFF"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView12"
+        android:layout_width="390dp"
+        android:layout_height="52dp"
+        android:layout_marginTop="367dp"
+        android:layout_marginBottom="392dp"
+        android:background="#00FFFFFF"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:text="Top 3 Receitas"
+        android:textAlignment="center"
+        android:textAllCaps="false"
+        android:textColor="#DB763E"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.428"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="287dp"
+        android:layout_height="37dp"
+        android:layout_marginStart="53dp"
+        android:layout_marginTop="184dp"
+        android:layout_marginEnd="53dp"
+        android:background="#FFFFFF"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:text="Busca por Receita"
+        android:textAlignment="center"
+        android:textAllCaps="true"
+        android:textColor="#DB763E"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="287dp"
+        android:layout_height="68dp"
+        android:layout_marginStart="53dp"
+        android:layout_marginTop="252dp"
+        android:layout_marginEnd="53dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/buscaIngredientes"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/captura_de_tela_2023_09_27_203945" />
+
+    <TextView
+        android:id="@+id/textView8"
+        android:layout_width="287dp"
+        android:layout_height="37dp"
+        android:layout_marginStart="53dp"
+        android:layout_marginTop="320dp"
+        android:layout_marginEnd="53dp"
+        android:background="#FFFFFF"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:text="Busca por Ingrediente"
+        android:textAlignment="center"
+        android:textAllCaps="true"
+        android:textColor="#DB763E"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/buscaIngredientes"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="287dp"
+        android:layout_height="68dp"
+        android:layout_marginStart="53dp"
+        android:layout_marginTop="116dp"
+        android:layout_marginEnd="53dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/img_receita"
+        tools:visibility="visible" />
+
+    <Button
+        android:id="@+id/buscaIngredientes"
+        android:layout_width="288dp"
+        android:layout_height="103dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="252dp"
+        android:layout_marginEnd="53dp"
+        android:layout_marginBottom="418dp"
+        android:background="@android:color/transparent"
+        android:fontFamily="@font/m_plus_1p"
+        android:gravity="center"
+        android:onClick="buscarIngredientes"
+        android:textAllCaps="false"
+        android:textColor="#00DB763E"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="SpeakableTextPresentCheck" />
+
+    <Button
+        android:id="@+id/home"
+        android:layout_width="199dp"
+        android:layout_height="60dp"
+        android:layout_marginEnd="194dp"
+        android:background="#00FFFFFF"
+        app:icon="@drawable/baseline_home_24"
+        app:iconGravity="textStart"
+        app:iconTint="#DB763E"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:ignore="SpeakableTextPresentCheck" />
+
+    <Button
+        android:id="@+id/perfil"
+        android:layout_width="194dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="199dp"
+        android:background="#00FFFFFF"
+        android:onClick="perfil"
+        app:icon="@drawable/baseline_person_24"
+        app:iconGravity="textStart"
+        app:iconTint="#DB763E"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:ignore="SpeakableTextPresentCheck" />
+
+    <Button
+        android:id="@+id/buscaReceitas"
+        android:layout_width="284dp"
+        android:layout_height="103dp"
+        android:layout_marginStart="53dp"
+        android:layout_marginTop="116dp"
+        android:layout_marginEnd="53dp"
+        android:layout_marginBottom="556dp"
+        android:background="@android:color/transparent"
+        android:fontFamily="@font/m_plus_1p"
+        android:gravity="center"
+        android:onClick="buscarReceitas"
+        android:textAllCaps="false"
+        app:iconTint="#00FFFFFF"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:rippleColor="#00FFFFFF"
+        tools:ignore="SpeakableTextPresentCheck" />
+
+    <TextView
+        android:id="@+id/nomeTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="9dp"
+        android:background="#00FFFFFF"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:text="Bem-vindo, Nome do Usuário"
+        android:textColor="#DB763E"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="45dp"
+        android:layout_height="34dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/image_removebg_preview__3_" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="420dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginBottom="70dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewTop3"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="0dp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

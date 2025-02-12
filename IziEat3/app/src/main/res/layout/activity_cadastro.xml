@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E4DCD1"
+    tools:context=".Cadastro">
+
+    <TextView
+        android:id="@+id/textView6"
+        android:layout_width="423dp"
+        android:layout_height="47dp"
+        android:background="#FFFFFF"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="-4dp" />
+
+    <ImageView
+        android:id="@+id/imageView6"
+        android:layout_width="45dp"
+        android:layout_height="34dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/image_removebg_preview__3_" />
+
+    <TextView
+        android:id="@+id/text_nome"
+        android:layout_width="300dp"
+        android:layout_height="34dp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="80dp"
+        android:height="29sp"
+        android:fontFamily="@font/m_plus_1p_bold"
+        android:gravity="left"
+        android:text="@string/nomeCadastro"
+        android:textAppearance="@style/login"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="@id/nome"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/nome"
+        android:layout_width="300dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:background="#F4F4F4"
+        android:ems="10"
+        android:hint="Nome"
+        android:inputType="textEmailAddress"
+        android:paddingLeft="15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/text_nome" />
+
+    <TextView
+        android:id="@+id/text_sobrenome"
+        android:layout_width="300dp"
+        android:layout_height="34dp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="20dp"
+        android:height="29sp"
+        android:fontFamily="@font/m_plus_1p_bold"
+        android:gravity="left"
+        android:text="@string/sobrenomeCadastro"
+        android:textAppearance="@style/login"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="@id/sobrenome"
+        app:layout_constraintTop_toBottomOf="@id/nome" />
+
+    <EditText
+        android:id="@+id/sobrenome"
+        android:layout_width="300dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:background="#F4F4F4"
+        android:ems="10"
+        android:hint="Sobrenome"
+        android:inputType="textEmailAddress"
+        android:paddingLeft="15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/text_sobrenome" />
+
+    <TextView
+        android:id="@+id/text_email"
+        android:layout_width="300dp"
+        android:layout_height="34dp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="20dp"
+        android:height="29sp"
+        android:fontFamily="@font/m_plus_1p_bold"
+        android:gravity="left"
+        android:text="@string/login_cadastro"
+        android:textAppearance="@style/login"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="@id/email"
+        app:layout_constraintTop_toBottomOf="@id/sobrenome" />
+
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="300dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:background="#F4F4F4"
+        android:ems="10"
+        android:hint="E-mail"
+        android:inputType="textEmailAddress"
+        android:paddingLeft="15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/text_email" />
+
+    <TextView
+        android:id="@+id/text_senha"
+        android:layout_width="300dp"
+        android:layout_height="34dp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="20dp"
+        android:height="29sp"
+        android:fontFamily="@font/m_plus_1p_bold"
+        android:gravity="left"
+        android:text="@string/senha"
+        android:textAppearance="@style/login"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="@id/senha"
+        app:layout_constraintTop_toBottomOf="@+id/email" />
+
+    <EditText
+        android:id="@+id/senha"
+        android:layout_width="300dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:background="#F4F4F4"
+        android:ems="10"
+        android:hint="Senha"
+        android:inputType="textPassword"
+        android:paddingLeft="15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/text_senha" />
+
+    <TextView
+        android:id="@+id/text_senha2"
+        android:layout_width="300dp"
+        android:layout_height="34dp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="20dp"
+        android:height="29sp"
+        android:fontFamily="@font/m_plus_1p_bold"
+        android:gravity="left"
+        android:text="@string/senha_confirmacao"
+        android:textAppearance="@style/login"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="@id/senha2"
+        app:layout_constraintTop_toBottomOf="@+id/senha" />
+
+    <EditText
+        android:id="@+id/senha2"
+        android:layout_width="300dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:background="#F4F4F4"
+        android:ems="10"
+        android:hint="Confirmação da Senha"
+        android:inputType="textPassword"
+        android:paddingLeft="15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/text_senha2" />
+
+    <Button
+        android:id="@+id/botaoCadastrar"
+        android:layout_width="326dp"
+        android:layout_height="67dp"
+        android:layout_marginTop="68dp"
+        android:text="Confirmar Cadastro"
+        android:backgroundTint="#DB763E"
+        android:viewportWidth="326"
+        android:viewportHeight="67"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.492"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/senha2" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="320dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="0dp"
+        android:fontFamily="sans-serif"
+        android:gravity="left"
+        android:text="@string/termos"
+        android:textAppearance="@style/login"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toTopOf="@+id/botaoCadastrar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ProgressBar
+        android:id="@+id/cadastroProgressBar"
+        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:indeterminate="true"
+        android:indeterminateTint="@color/white"
+        android:visibility="invisible"
+        app:layout_constraintTop_toBottomOf="@+id/botaoCadastrar"
+        tools:layout_editor_absoluteX="0dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
